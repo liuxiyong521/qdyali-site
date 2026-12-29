@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# 本地临时文件
+qingdao_yali_intro.md
+*.tmp
+
+# 构建产物可由 CI 重新生成；本地构建的 site/ 建议提交以便 Pages 直接使用
