@@ -7,16 +7,11 @@ on:
       - 'content/**'
       - 'site/**'
       - 'build.py'
+      - '.github/workflows/**'
   workflow_dispatch: {}
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
+  contents: write
 
 jobs:
   build:
@@ -30,16 +25,12 @@ jobs:
       - name: 构建静态网站
         run: python build.py
 
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: 发布到 gh-pages 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages
+          git rm -rf .
+          git add site/
+          git commit -m "部署站点: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          git push --force origin gh-pages
