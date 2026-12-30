@@ -21,6 +21,8 @@ import os
 import re
 import sys
 import html
+import ssl
+import time
 import urllib.request
 import urllib.error
 from datetime import datetime, date
@@ -31,27 +33,44 @@ RAW_DIR = os.path.join(ROOT, "raw")
 
 UA = "Mozilla/5.0 (compatible; YaliNewsBot/1.0; +https://github.com/liuxiyong521/qdyali-site)"
 
+# 政府网站证书常不规范，放宽 SSL 验证，避免因证书问题整体失败
+SSL_CTX = ssl.create_default_context()
+SSL_CTX.check_hostname = False
+SSL_CTX.verify_mode = ssl.CERT_NONE
+
 
 def load_sources():
     with open(SOURCES_FILE, "r", encoding="utf-8") as f:
         return json.load(f)["sources"]
 
 
-def fetch_html(url, encoding="utf-8"):
-    req = urllib.request.Request(url, headers={
-        "User-Agent": UA,
-        "Accept": "text/html,application/xhtml+xml",
-        "Accept-Language": "zh-CN,zh;q=0.9",
-    })
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = resp.read()
-    # 尝试指定编码，失败则回退
-    for enc in (encoding, "utf-8", "gbk", "gb2312"):
+def fetch_html(url, encoding="utf-8", retries=2):
+    """抓取页面，带重试；对 SSL 证书问题容错。"""
+    last_err = None
+    for attempt in range(retries + 1):
         try:
-            return data.decode(enc, errors="strict")
-        except (UnicodeDecodeError, LookupError):
-            continue
-    return data.decode("utf-8", errors="ignore")
+            req = urllib.request.Request(url, headers={
+                "User-Agent": UA,
+                "Accept": "text/html,application/xhtml+xml",
+                "Accept-Language": "zh-CN,zh;q=0.9",
+            })
+            with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as resp:
+                data = resp.read()
+            # 尝试指定编码，失败则回退
+            for enc in (encoding, "utf-8", "gbk", "gb2312"):
+                try:
+                    return data.decode(enc, errors="strict")
+                except (UnicodeDecodeError, LookupError):
+                    continue
+            return data.decode("utf-8", errors="ignore")
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, ssl.SSLError) as e:
+            last_err = e
+            # HTTP 4xx（非 429/5xx）通常重试无意义，直接抛出
+            if isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500 and e.code != 429:
+                raise
+            if attempt < retries:
+                time.sleep(1.5)
+    raise last_err
 
 
 def extract_items(html_text, url):
