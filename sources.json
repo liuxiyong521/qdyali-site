@@ -1,23 +1,101 @@
 {
-  "说明": "行业资讯采集源配置。政府官网结构会变动，URL失效时可更新。每条含 name、url、编码、关键词过滤。",
+  "说明": "行业资讯采集源配置。政府官网结构会变动，URL失效时可更新。每条含 name、url、编码、关键词过滤。关键词聚焦通知公告与项目申报。",
   "sources": [
     {
-      "name": "中国国家认证认可监督管理委员会-公告",
+      "name": "国家认证认可监督管理委员会-公告",
       "url": "http://www.cnca.gov.cn/zwxx/gg/",
       "encoding": "utf-8",
       "keywords": ["认证", "体系", "标准", "认可", "公告", "通知", "目录", "规则"]
     },
     {
-      "name": "工业和信息化部-政策文件",
-      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/index.html",
+      "name": "国家工业和信息化部",
+      "url": "https://www.miit.gov.cn/",
       "encoding": "utf-8",
-      "keywords": ["认证", "体系", "申报", "项目", "标准", "技术", "智能", "两化融合", "工业", "制造"]
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "标准", "技术", "制造", "工业", "两化融合", "智能"]
     },
     {
-      "name": "国家发展改革委-政策发布",
-      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+      "name": "山东省工业和信息化厅",
+      "url": "https://gxt.shandong.gov.cn/",
       "encoding": "utf-8",
-      "keywords": ["项目", "申报", "产业", "制造", "政策", "标准", "技术"]
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "标准", "技术", "制造", "工业", "两化融合", "智能", "专精特新"]
+    },
+    {
+      "name": "山东省科学技术厅",
+      "url": "https://kjt.shandong.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "高企", "高新技术", "科技", "研发", "企业"]
+    },
+    {
+      "name": "青岛市科学技术局",
+      "url": "https://qdstc.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "高企", "高新技术", "科技", "研发", "企业"]
+    },
+    {
+      "name": "青岛市工业和信息化局",
+      "url": "https://gip.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "标准", "技术", "制造", "工业", "专精特新", "智能"]
+    },
+    {
+      "name": "青岛市发展和改革委员会",
+      "url": "https://dcfg.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "产业", "制造", "政策", "标准"]
+    },
+    {
+      "name": "青岛市市场监督管理局",
+      "url": "https://amr.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "认证", "标准", "质量", "体系", "认可", "项目"]
+    },
+    {
+      "name": "青岛市海洋发展局",
+      "url": "https://hyj.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "产业", "海洋", "政策"]
+    },
+    {
+      "name": "青岛市人力资源和社会保障局",
+      "url": "https://hrss.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "人才", "政策", "补贴", "认定"]
+    },
+    {
+      "name": "青岛市民营经济发展局",
+      "url": "https://myj.qingdao.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "民营", "企业", "专精特新", "政策", "认定"]
+    },
+    {
+      "name": "潍坊市工业和信息化局",
+      "url": "https://gip.weifang.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "标准", "技术", "制造", "工业", "专精特新", "智能"]
+    },
+    {
+      "name": "潍坊市科学技术局",
+      "url": "https://kjj.weifang.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "高企", "高新技术", "科技", "研发", "企业"]
+    },
+    {
+      "name": "贵州省科学技术厅",
+      "url": "https://kjt.guizhou.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "高企", "高新技术", "科技", "研发", "企业"]
+    },
+    {
+      "name": "贵州省工业和信息化厅",
+      "url": "https://gxt.guizhou.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "项目", "认定", "标准", "技术", "制造", "工业", "专精特新", "智能"]
+    },
+    {
+      "name": "国家高新技术企业认定",
+      "url": "https://www.innocom.gov.cn/",
+      "encoding": "utf-8",
+      "keywords": ["通知", "公告", "申报", "认定", "高企", "高新技术", "企业", "研发"]
     }
   ]
 }
