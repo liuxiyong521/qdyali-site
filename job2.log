@@ -1,0 +1,166 @@
+﻿2026-12-29T05:51:12.5308706Z Current runner version: '2.338.2'
+2026-12-29T05:51:12.5331694Z ##[group]Runner Image Provisioner
+2026-12-29T05:51:12.5332540Z Hosted Compute Agent
+2026-12-29T05:51:12.5333106Z Version: 20261207.648
+2026-12-29T05:51:12.5333783Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T05:51:12.5334514Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T05:51:12.5335145Z Worker ID: {0e8e889a-1068-432a-bfcf-080f36d1bf8b}
+2026-12-29T05:51:12.5335873Z Region: us-east-1
+2026-12-29T05:51:12.5336404Z Cloud: AWS
+2026-12-29T05:51:12.5336943Z ##[endgroup]
+2026-12-29T05:51:12.5338275Z ##[group]Operating System
+2026-12-29T05:51:12.5338912Z Ubuntu
+2026-12-29T05:51:12.5339413Z 26.04.1
+2026-12-29T05:51:12.5339910Z LTS
+2026-12-29T05:51:12.5340824Z ##[endgroup]
+2026-12-29T05:51:12.5341369Z ##[group]Runner Image
+2026-12-29T05:51:12.5341972Z Image: ubuntu-26.04
+2026-12-29T05:51:12.5342516Z Version: 20261214.36.1
+2026-12-29T05:51:12.5343798Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-29T05:51:12.5345636Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-29T05:51:12.5346572Z ##[endgroup]
+2026-12-29T05:51:12.5347655Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T05:51:12.5350009Z Contents: write
+2026-12-29T05:51:12.5350820Z Metadata: read
+2026-12-29T05:51:12.5351357Z ##[endgroup]
+2026-12-29T05:51:12.5353556Z Secret source: Actions
+2026-12-29T05:51:12.5354457Z Cache mode: write
+2026-12-29T05:51:12.5355317Z Prepare workflow directory
+2026-12-29T05:51:12.5684437Z Prepare all required actions
+2026-12-29T05:51:12.5750128Z Getting action download info
+2026-12-29T05:51:12.7884695Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-29T05:51:13.9213678Z Complete job name: build
+2026-12-29T05:51:13.9941138Z ##[group]Run actions/checkout@v4
+2026-12-29T05:51:13.9942414Z with:
+2026-12-29T05:51:13.9943197Z   repository: liuxiyong521/qdyali-site
+2026-12-29T05:51:13.9950574Z   token: ***
+2026-12-29T05:51:13.9951457Z   ssh-strict: true
+2026-12-29T05:51:13.9952337Z   ssh-user: git
+2026-12-29T05:51:13.9953166Z   persist-credentials: true
+2026-12-29T05:51:13.9954033Z   clean: true
+2026-12-29T05:51:13.9954849Z   sparse-checkout-cone-mode: true
+2026-12-29T05:51:13.9955805Z   fetch-depth: 1
+2026-12-29T05:51:13.9956605Z   fetch-tags: false
+2026-12-29T05:51:13.9957436Z   show-progress: true
+2026-12-29T05:51:13.9958247Z   lfs: false
+2026-12-29T05:51:13.9958989Z   submodules: false
+2026-12-29T05:51:13.9959811Z   set-safe-directory: true
+2026-12-29T05:51:13.9960861Z   allow-unsafe-pr-checkout: false
+2026-12-29T05:51:13.9962123Z ##[endgroup]
+2026-12-29T05:51:14.0808367Z Syncing repository: liuxiyong521/qdyali-site
+2026-12-29T05:51:14.0812175Z ##[group]Getting Git version info
+2026-12-29T05:51:14.0814157Z Working directory is '/home/runner/work/qdyali-site/qdyali-site'
+2026-12-29T05:51:14.0816742Z [command]/usr/bin/git version
+2026-12-29T05:51:14.0817991Z git version 2.56.1
+2026-12-29T05:51:14.0822139Z ##[endgroup]
+2026-12-29T05:51:14.0829054Z Temporarily overriding HOME='/home/runner/work/_temp/2110863c-1377-4a44-8945-71d7a298dde3' before making global git config changes
+2026-12-29T05:51:14.0832714Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T05:51:14.0835528Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/qdyali-site/qdyali-site
+2026-12-29T05:51:14.1107014Z Deleting the contents of '/home/runner/work/qdyali-site/qdyali-site'
+2026-12-29T05:51:14.1115302Z ##[group]Initializing the repository
+2026-12-29T05:51:14.1117683Z [command]/usr/bin/git init /home/runner/work/qdyali-site/qdyali-site
+2026-12-29T05:51:14.1479148Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-29T05:51:14.1481247Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-29T05:51:14.1483216Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-29T05:51:14.1484711Z hint: call:
+2026-12-29T05:51:14.1485471Z hint:
+2026-12-29T05:51:14.1486415Z hint: 	git config --global init.defaultBranch <name>
+2026-12-29T05:51:14.1487496Z hint:
+2026-12-29T05:51:14.1488537Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-29T05:51:14.1490149Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-29T05:51:14.1491663Z hint:
+2026-12-29T05:51:14.1492420Z hint: 	git branch -m <name>
+2026-12-29T05:51:14.1493244Z hint:
+2026-12-29T05:51:14.1494324Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-29T05:51:14.1501346Z Initialized empty Git repository in /home/runner/work/qdyali-site/qdyali-site/.git/
+2026-12-29T05:51:14.1508167Z [command]/usr/bin/git remote add origin https://github.com/liuxiyong521/qdyali-site
+2026-12-29T05:51:14.1563115Z ##[endgroup]
+2026-12-29T05:51:14.1564491Z ##[group]Disabling automatic garbage collection
+2026-12-29T05:51:14.1565689Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-29T05:51:14.1584498Z ##[endgroup]
+2026-12-29T05:51:14.1585803Z ##[group]Setting up auth
+2026-12-29T05:51:14.1587998Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T05:51:14.1611957Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T05:51:14.4398432Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T05:51:14.4421756Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T05:51:14.4599615Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T05:51:14.4622486Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T05:51:14.4793619Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-29T05:51:14.4818363Z ##[endgroup]
+2026-12-29T05:51:14.4819195Z ##[group]Fetching the repository
+2026-12-29T05:51:14.4824399Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ceefde1e2984c518b107f22168589e38be8752ff:refs/remotes/origin/main
+2026-12-29T05:51:14.7312803Z From https://github.com/liuxiyong521/qdyali-site
+2026-12-29T05:51:14.7313378Z  * [new ref]         ceefde1e2984c518b107f22168589e38be8752ff -> origin/main
+2026-12-29T05:51:14.7316834Z ##[endgroup]
+2026-12-29T05:51:14.7317308Z ##[group]Determining the checkout info
+2026-12-29T05:51:14.7318704Z ##[endgroup]
+2026-12-29T05:51:14.7323233Z [command]/usr/bin/git sparse-checkout disable
+2026-12-29T05:51:14.7372239Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-29T05:51:14.7393083Z ##[group]Checking out the ref
+2026-12-29T05:51:14.7431133Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-29T05:51:14.7505486Z Switched to a new branch 'main'
+2026-12-29T05:51:14.7512484Z branch 'main' set up to track 'origin/main'.
+2026-12-29T05:51:14.7515762Z ##[endgroup]
+2026-12-29T05:51:14.7554966Z [command]/usr/bin/git log -1 --format=%H
+2026-12-29T05:51:14.7572095Z ceefde1e2984c518b107f22168589e38be8752ff
+2026-12-29T05:51:14.7726871Z ##[group]Run python build.py --check
+2026-12-29T05:51:14.7727318Z [36;1mpython build.py --check[0m
+2026-12-29T05:51:15.0880768Z shell: /usr/bin/bash -e {0}
+2026-12-29T05:51:15.0881321Z ##[endgroup]
+2026-12-29T05:51:15.1139163Z [校验通过] 共 4 篇文章
+2026-12-29T05:51:15.1203280Z ##[group]Run python build.py
+2026-12-29T05:51:15.1203660Z [36;1mpython build.py[0m
+2026-12-29T05:51:15.1230064Z shell: /usr/bin/bash -e {0}
+2026-12-29T05:51:15.1230576Z ##[endgroup]
+2026-12-29T05:51:15.1459476Z [校验通过] 共 4 篇文章
+2026-12-29T05:51:15.1460184Z [构建完成] 首页/资讯/服务/关于/联系 + 4 篇文章 → site/
+2026-12-29T05:51:15.1517038Z ##[group]Run git config user.name "github-actions[bot]"
+2026-12-29T05:51:15.1517576Z [36;1mgit config user.name "github-actions[bot]"[0m
+2026-12-29T05:51:15.1518005Z [36;1mgit config user.email "github-actions[bot]@users.noreply.github.com"[0m
+2026-12-29T05:51:15.1518443Z [36;1mgit checkout --orphan gh-pages[0m
+2026-12-29T05:51:15.1518751Z [36;1mgit rm -rf .[0m
+2026-12-29T05:51:15.1519005Z [36;1mgit add site/[0m
+2026-12-29T05:51:15.1519358Z [36;1mgit commit -m "部署站点: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"[0m
+2026-12-29T05:51:15.1519745Z [36;1mgit push --force origin gh-pages[0m
+2026-12-29T05:51:15.1543129Z shell: /usr/bin/bash -e {0}
+2026-12-29T05:51:15.1543516Z ##[endgroup]
+2026-12-29T05:51:15.1619476Z Switched to a new branch 'gh-pages'
+2026-12-29T05:51:15.1635180Z rm '.github/workflows/deploy.yml'
+2026-12-29T05:51:15.1635626Z rm '.gitignore'
+2026-12-29T05:51:15.1635962Z rm '.slidep/slidep.log'
+2026-12-29T05:51:15.1636313Z rm '.workbuddy/memory/2026-12-29.md'
+2026-12-29T05:51:15.1636697Z rm 'README.md'
+2026-12-29T05:51:15.1636948Z rm 'build.py'
+2026-12-29T05:51:15.1637246Z rm 'content/2026-12-05-company-relocation.md'
+2026-12-29T05:51:15.1637639Z rm 'content/2026-12-12-hightech-enterprise-maintenance.md'
+2026-12-29T05:51:15.1638029Z rm 'content/2026-12-20-specialized-sme-pyramid.md'
+2026-12-29T05:51:15.1638415Z rm 'content/2026-12-29-iso-five-systems-guide.md'
+2026-12-29T05:51:15.1638756Z rm 'site/about.html'
+2026-12-29T05:51:15.1639028Z rm 'site/assets/app.js'
+2026-12-29T05:51:15.1639315Z rm 'site/assets/style.css'
+2026-12-29T05:51:15.1639587Z rm 'site/contact.html'
+2026-12-29T05:51:15.1639829Z rm 'site/index.html'
+2026-12-29T05:51:15.1640092Z rm 'site/news.html'
+2026-12-29T05:51:15.1640592Z rm 'site/posts/2026-12-05-company-relocation.html'
+2026-12-29T05:51:15.1641058Z rm 'site/posts/2026-12-12-hightech-enterprise-maintenance.html'
+2026-12-29T05:51:15.1641521Z rm 'site/posts/2026-12-20-specialized-sme-pyramid.html'
+2026-12-29T05:51:15.1641890Z rm 'site/posts/2026-12-29-iso-five-systems-guide.html'
+2026-12-29T05:51:15.1642256Z rm 'site/services.html'
+2026-12-29T05:51:15.1644958Z fatal: pathspec 'site/' did not match any files
+2026-12-29T05:51:15.1654434Z ##[error]Process completed with exit code 128.
+2026-12-29T05:51:15.1758754Z Post job cleanup.
+2026-12-29T05:51:15.2371173Z [command]/usr/bin/git version
+2026-12-29T05:51:15.2390408Z git version 2.56.1
+2026-12-29T05:51:15.2414128Z Temporarily overriding HOME='/home/runner/work/_temp/7f6cffbf-3e9f-4dc8-bbfd-6467f4fb7286' before making global git config changes
+2026-12-29T05:51:15.2415344Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T05:51:15.2417406Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/qdyali-site/qdyali-site
+2026-12-29T05:51:15.2442812Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T05:51:15.2464864Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T05:51:15.2644779Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T05:51:15.2658468Z http.https://github.com/.extraheader
+2026-12-29T05:51:15.2665855Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-29T05:51:15.2690431Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T05:51:15.2886751Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T05:51:15.2907296Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T05:51:15.3190106Z Cleaning up orphan processes
+2026-12-29T05:51:15.3466445Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
