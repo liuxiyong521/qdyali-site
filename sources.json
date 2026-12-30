@@ -1,0 +1,23 @@
+{
+  "说明": "行业资讯采集源配置。政府官网结构会变动，URL失效时可更新。每条含 name、url、编码、关键词过滤。",
+  "sources": [
+    {
+      "name": "中国国家认证认可监督管理委员会-公告",
+      "url": "http://www.cnca.gov.cn/zwxx/gg/",
+      "encoding": "utf-8",
+      "keywords": ["认证", "体系", "标准", "认可", "公告", "通知", "目录", "规则"]
+    },
+    {
+      "name": "工业和信息化部-政策文件",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/index.html",
+      "encoding": "utf-8",
+      "keywords": ["认证", "体系", "申报", "项目", "标准", "技术", "智能", "两化融合", "工业", "制造"]
+    },
+    {
+      "name": "国家发展改革委-政策发布",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+      "encoding": "utf-8",
+      "keywords": ["项目", "申报", "产业", "制造", "政策", "标准", "技术"]
+    }
+  ]
+}

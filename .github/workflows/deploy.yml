@@ -1,0 +1,38 @@
+name: 构建并部署官网
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'site/**'
+      - 'build.py'
+      - '.github/workflows/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 校验文章格式
+        run: python build.py --check
+
+      - name: 构建静态网站
+        run: python build.py
+
+      - name: 发布到 gh-pages 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages
+          git rm -rf --cached -q .
+          mv site/* ./
+          rmdir site
+          git add -A
+          git commit -m "部署站点: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          git push --force origin gh-pages
